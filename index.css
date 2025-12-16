@@ -1,0 +1,135 @@
+/* COLOR PALETTE */
+:root {
+    --navy: #2F4156;
+    --teal: #567C8D;
+    --skyblue: #C8D9E6;
+    --beige: #F5EFEB;
+    --white: #FFFFFF;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--white);
+    color: var(--navy);
+}
+
+/* NAVBAR */
+.navbar {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 15px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Poppins', sans-serif;
+    font-size: 20px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--teal);
+}
+
+/* HERO */
+.hero {
+    height: 85vh;
+    background: linear-gradient(to right, var(--skyblue), var(--beige));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+
+
+.hero h1 {
+    font-family: 'Poppins', sans-serif;
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons button {
+    padding: 12px 25px;
+    margin: 5px;
+    border-radius: 25px;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+}
+
+.primary-btn {
+    background-color: var(--teal);
+    color: var(--white);
+}
+
+.secondary-btn {
+    background-color: transparent;
+    border: 2px solid var(--navy);
+    color: var(--navy);
+}
+
+/* DOMAINS */
+.domains {
+    padding: 60px 40px;
+    background-color: var(--white);
+    text-align: center;
+}
+
+.domains h2 {
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 40px;
+}
+
+.domain-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background-color: var(--skyblue);
+    padding: 30px;
+    border-radius: 15px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background-color: var(--teal);
+    color: var(--white);
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--navy);
+    color: var(--white);
+    text-align: center;
+    padding: 15px;
+}
